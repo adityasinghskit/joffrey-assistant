@@ -1,0 +1,1033 @@
+{
+ "cases": {
+  "scored": 91,
+  "dev": 61,
+  "test": 30,
+  "kb_gaps": [
+   "Where do I change the bank account my money goes to?",
+   "Do you reply in Spanish or Hindi?"
+  ]
+ },
+ "picked": {
+  "top_k": 8,
+  "candidates": 20,
+  "token_budget": 4000,
+  "rrf_k": 60,
+  "w_dense": 3.0,
+  "w_bm25": 0.25,
+  "history_turns": 0,
+  "query_chars": 500
+ },
+ "tuning_top5": [
+  {
+   "recall_at_8": 0.9836065573770492,
+   "mrr": 0.8128024980483997,
+   "w_dense": 3.0,
+   "w_bm25": 0.25,
+   "history_turns": 0
+  },
+  {
+   "recall_at_8": 0.9836065573770492,
+   "mrr": 0.8047814207650273,
+   "w_dense": 2.0,
+   "w_bm25": 0.25,
+   "history_turns": 0
+  },
+  {
+   "recall_at_8": 0.9836065573770492,
+   "mrr": 0.8018735362997658,
+   "w_dense": 3.0,
+   "w_bm25": 0.25,
+   "history_turns": 1
+  },
+  {
+   "recall_at_8": 0.9836065573770492,
+   "mrr": 0.8006830601092897,
+   "w_dense": 1.5,
+   "w_bm25": 0.25,
+   "history_turns": 0
+  },
+  {
+   "recall_at_8": 0.9836065573770492,
+   "mrr": 0.8006830601092897,
+   "w_dense": 3.0,
+   "w_bm25": 0.5,
+   "history_turns": 0
+  }
+ ],
+ "prompt_tokens": {
+  "whole_kb": 35359,
+  "rag_avg_retrieved": 2151,
+  "rag_overview": 737
+ },
+ "results": {
+  "BM25 only": {
+   "dev": {
+    "n": 61,
+    "recall_at": {
+     "1": 0.45901639344262296,
+     "2": 0.5573770491803278,
+     "3": 0.639344262295082,
+     "4": 0.6721311475409836,
+     "5": 0.6885245901639344,
+     "6": 0.7540983606557377,
+     "7": 0.7704918032786885,
+     "8": 0.7704918032786885,
+     "9": 0.8032786885245902,
+     "10": 0.8360655737704918
+    },
+    "mrr": 0.5755251267762054,
+    "recall_at_8_served": 0.7704918032786885,
+    "misses": [
+     {
+      "id": "R03",
+      "question": "I want to link my Etsy store to this site, what are the steps?",
+      "rank": 9,
+      "top3": [
+       "54-etsy-growth#etsy-ads",
+       "61-smart-listing-flow#smart-listing-in-the-portal-signed-in-sellers",
+       "50-etsy-basics#other-basics"
+      ]
+     },
+     {
+      "id": "R13",
+      "question": "Could you create several listings at once for me?",
+      "rank": null,
+      "top3": [
+       "65-photo-studio-joffrey-plan-features#media-library-sidebar-media-library",
+       "64-orders-dashboard-pinterest#pinterest-sidebar-pinterest-premium-plan",
+       "63-shop-analysis-and-competitive#compare-vs-competitors-inside-the-portal/messages-you-may-see"
+      ]
+     },
+     {
+      "id": "R17",
+      "question": "What does it cost to sell things on Etsy?",
+      "rank": null,
+      "top3": [
+       "50-etsy-basics#opening-a-shop-typical-steps",
+       "54-etsy-growth#stats",
+       "51-etsy-listings-seo#search-ranking-basics-general"
+      ]
+     },
+     {
+      "id": "R19",
+      "question": "Is there a way to increase the resolution of a product photo?",
+      "rank": 9,
+      "top3": [
+       "65-photo-studio-joffrey-plan-features#photo-studio-generate-product-photos-with-ai",
+       "51-etsy-listings-seo#photos-video-and-alt-text",
+       "65-photo-studio-joffrey-plan-features#photo-studio-generate-product-photos-with-ai-p4"
+      ]
+     },
+     {
+      "id": "R22",
+      "question": "where did that listing end up?",
+      "rank": 19,
+      "top3": [
+       "67-chat-actions#intro-p5",
+       "67-chat-actions#common-problems",
+       "30-plans-credits-payments#how-plans-work"
+      ]
+     },
+     {
+      "id": "R23",
+      "question": "Could you post my listing to Pinterest?",
+      "rank": 12,
+      "top3": [
+       "62-listing-manager-bulk-templates#listings-page-sidebar-listings/row-menu-on-a-row-hidden-in-schedule-mode",
+       "62-listing-manager-bulk-templates#listings-page-sidebar-listings/table-columns",
+       "62-listing-manager-bulk-templates#common-problems-and-fixes"
+      ]
+     },
+     {
+      "id": "R25",
+      "question": "Which screen shows listings that are set to go live later?",
+      "rank": null,
+      "top3": [
+       "67-chat-actions#intro-p2",
+       "64-orders-dashboard-pinterest#pinterest-sidebar-pinterest-premium-plan",
+       "60-portal-navigation#who-sees-what-client-and-operations"
+      ]
+     },
+     {
+      "id": "R32",
+      "question": "How do I add image descriptions for accessibility?",
+      "rank": 12,
+      "top3": [
+       "51-etsy-listings-seo#photos-video-and-alt-text",
+       "61-smart-listing-flow#smart-listing-in-the-portal-signed-in-sellers",
+       "30-plans-credits-payments#what-costs-credits"
+      ]
+     },
+     {
+      "id": "R37",
+      "question": "What exactly is Etsy?",
+      "rank": 14,
+      "top3": [
+       "67-chat-actions#intro",
+       "40-account-and-escalation#verification-kyc-business-verification",
+       "67-chat-actions#intro-p2"
+      ]
+     },
+     {
+      "id": "S18",
+      "question": "etsy is holding my money, why?",
+      "rank": 18,
+      "top3": [
+       "53-etsy-orders-payments#etsy-payments",
+       "53-etsy-orders-payments#payout-deposit-schedule",
+       "40-account-and-escalation#when-to-raise-a-support-ticket"
+      ]
+     },
+     {
+      "id": "S25",
+      "question": "what do I get in the free shop analysis report",
+      "rank": 10,
+      "top3": [
+       "63-shop-analysis-and-competitive#shop-analysis-public-page",
+       "63-shop-analysis-and-competitive#common-problems-and-fixes",
+       "63-shop-analysis-and-competitive#compare-vs-competitors-inside-the-portal/when-and-how-analyses-happen"
+      ]
+     },
+     {
+      "id": "S29",
+      "question": "what emails or notifications will i get",
+      "rank": 10,
+      "top3": [
+       "60-portal-navigation#signing-in-and-first-time-setup",
+       "40-account-and-escalation#sign-in-and-password",
+       "64-orders-dashboard-pinterest#help-support"
+      ]
+     },
+     {
+      "id": "N18",
+      "question": "Can I try Smart Listing without signing up?",
+      "rank": 14,
+      "top3": [
+       "60-portal-navigation#signing-in-and-first-time-setup",
+       "10-etsy-connection#how-to-connect",
+       "20-listings#creating-listings"
+      ]
+     },
+     {
+      "id": "N22",
+      "question": "What makes a good first photo on Etsy?",
+      "rank": 11,
+      "top3": [
+       "50-etsy-basics#seller-account-and-settings",
+       "67-chat-actions#intro-p2",
+       "67-chat-actions#intro-p3"
+      ]
+     }
+    ]
+   },
+   "test": {
+    "n": 30,
+    "recall_at": {
+     "1": 0.36666666666666664,
+     "2": 0.5333333333333333,
+     "3": 0.6333333333333333,
+     "4": 0.6333333333333333,
+     "5": 0.6666666666666666,
+     "6": 0.7,
+     "7": 0.7,
+     "8": 0.7666666666666667,
+     "9": 0.8,
+     "10": 0.8
+    },
+    "mrr": 0.5122400284900285,
+    "recall_at_8_served": 0.7666666666666667,
+    "misses": [
+     {
+      "id": "R01",
+      "question": "Is it possible for you to set a publish time on one of my listings?",
+      "rank": null,
+      "top3": [
+       "20-listings#common-publish-failures-and-fixes",
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/scheduling-a-publish-premium-plan",
+       "51-etsy-listings-seo#practical-checklist"
+      ]
+     },
+     {
+      "id": "R05",
+      "question": "and if I need to do more than that in one go?",
+      "rank": 9,
+      "top3": [
+       "64-orders-dashboard-pinterest#connecting-marketplaces",
+       "64-orders-dashboard-pinterest#pinterest-sidebar-pinterest-premium-plan",
+       "61-smart-listing-flow#smart-listing-in-the-portal-signed-in-sellers"
+      ]
+     },
+     {
+      "id": "R08",
+      "question": "so how is that priced?",
+      "rank": null,
+      "top3": []
+     },
+     {
+      "id": "R26",
+      "question": "one of them never got published at the time I picked, why?",
+      "rank": 16,
+      "top3": [
+       "60-portal-navigation#who-sees-what-client-and-operations",
+       "66-chat-ai-listing#steps",
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/bottom-bar-buttons"
+      ]
+     },
+     {
+      "id": "R31",
+      "question": "What are your subscription prices?",
+      "rank": null,
+      "top3": [
+       "30-plans-credits-payments#the-plans-p2",
+       "64-orders-dashboard-pinterest#billing-plans-settings-billing-plans",
+       "52-etsy-fees-policies#fee-categories"
+      ]
+     },
+     {
+      "id": "S22",
+      "question": "where are all the pictures i uploaded",
+      "rank": 13,
+      "top3": [
+       "60-portal-navigation#the-sidebar-icon-rail",
+       "53-etsy-orders-payments#shipping-and-tracking",
+       "64-orders-dashboard-pinterest#cost-calculator-public-page"
+      ]
+     },
+     {
+      "id": "N19",
+      "question": "Any tips for answering buyer messages?",
+      "rank": null,
+      "top3": [
+       "67-chat-actions#intro",
+       "54-etsy-growth#seasonal-tips",
+       "67-chat-actions#intro-p4"
+      ]
+     }
+    ]
+   },
+   "all": {
+    "n": 91,
+    "recall_at": {
+     "1": 0.42857142857142855,
+     "2": 0.5494505494505495,
+     "3": 0.6373626373626373,
+     "4": 0.6593406593406593,
+     "5": 0.6813186813186813,
+     "6": 0.7362637362637363,
+     "7": 0.7472527472527473,
+     "8": 0.7692307692307693,
+     "9": 0.8021978021978022,
+     "10": 0.8241758241758241
+    },
+    "mrr": 0.5546619075609822,
+    "recall_at_8_served": 0.7692307692307693,
+    "misses": [
+     {
+      "id": "R01",
+      "question": "Is it possible for you to set a publish time on one of my listings?",
+      "rank": null,
+      "top3": [
+       "20-listings#common-publish-failures-and-fixes",
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/scheduling-a-publish-premium-plan",
+       "51-etsy-listings-seo#practical-checklist"
+      ]
+     },
+     {
+      "id": "R03",
+      "question": "I want to link my Etsy store to this site, what are the steps?",
+      "rank": 9,
+      "top3": [
+       "54-etsy-growth#etsy-ads",
+       "61-smart-listing-flow#smart-listing-in-the-portal-signed-in-sellers",
+       "50-etsy-basics#other-basics"
+      ]
+     },
+     {
+      "id": "R05",
+      "question": "and if I need to do more than that in one go?",
+      "rank": 9,
+      "top3": [
+       "64-orders-dashboard-pinterest#connecting-marketplaces",
+       "64-orders-dashboard-pinterest#pinterest-sidebar-pinterest-premium-plan",
+       "61-smart-listing-flow#smart-listing-in-the-portal-signed-in-sellers"
+      ]
+     },
+     {
+      "id": "R08",
+      "question": "so how is that priced?",
+      "rank": null,
+      "top3": []
+     },
+     {
+      "id": "R13",
+      "question": "Could you create several listings at once for me?",
+      "rank": null,
+      "top3": [
+       "65-photo-studio-joffrey-plan-features#media-library-sidebar-media-library",
+       "64-orders-dashboard-pinterest#pinterest-sidebar-pinterest-premium-plan",
+       "63-shop-analysis-and-competitive#compare-vs-competitors-inside-the-portal/messages-you-may-see"
+      ]
+     },
+     {
+      "id": "R17",
+      "question": "What does it cost to sell things on Etsy?",
+      "rank": null,
+      "top3": [
+       "50-etsy-basics#opening-a-shop-typical-steps",
+       "54-etsy-growth#stats",
+       "51-etsy-listings-seo#search-ranking-basics-general"
+      ]
+     },
+     {
+      "id": "R19",
+      "question": "Is there a way to increase the resolution of a product photo?",
+      "rank": 9,
+      "top3": [
+       "65-photo-studio-joffrey-plan-features#photo-studio-generate-product-photos-with-ai",
+       "51-etsy-listings-seo#photos-video-and-alt-text",
+       "65-photo-studio-joffrey-plan-features#photo-studio-generate-product-photos-with-ai-p4"
+      ]
+     },
+     {
+      "id": "R22",
+      "question": "where did that listing end up?",
+      "rank": 19,
+      "top3": [
+       "67-chat-actions#intro-p5",
+       "67-chat-actions#common-problems",
+       "30-plans-credits-payments#how-plans-work"
+      ]
+     },
+     {
+      "id": "R23",
+      "question": "Could you post my listing to Pinterest?",
+      "rank": 12,
+      "top3": [
+       "62-listing-manager-bulk-templates#listings-page-sidebar-listings/row-menu-on-a-row-hidden-in-schedule-mode",
+       "62-listing-manager-bulk-templates#listings-page-sidebar-listings/table-columns",
+       "62-listing-manager-bulk-templates#common-problems-and-fixes"
+      ]
+     },
+     {
+      "id": "R25",
+      "question": "Which screen shows listings that are set to go live later?",
+      "rank": null,
+      "top3": [
+       "67-chat-actions#intro-p2",
+       "64-orders-dashboard-pinterest#pinterest-sidebar-pinterest-premium-plan",
+       "60-portal-navigation#who-sees-what-client-and-operations"
+      ]
+     },
+     {
+      "id": "R26",
+      "question": "one of them never got published at the time I picked, why?",
+      "rank": 16,
+      "top3": [
+       "60-portal-navigation#who-sees-what-client-and-operations",
+       "66-chat-ai-listing#steps",
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/bottom-bar-buttons"
+      ]
+     },
+     {
+      "id": "R31",
+      "question": "What are your subscription prices?",
+      "rank": null,
+      "top3": [
+       "30-plans-credits-payments#the-plans-p2",
+       "64-orders-dashboard-pinterest#billing-plans-settings-billing-plans",
+       "52-etsy-fees-policies#fee-categories"
+      ]
+     },
+     {
+      "id": "R32",
+      "question": "How do I add image descriptions for accessibility?",
+      "rank": 12,
+      "top3": [
+       "51-etsy-listings-seo#photos-video-and-alt-text",
+       "61-smart-listing-flow#smart-listing-in-the-portal-signed-in-sellers",
+       "30-plans-credits-payments#what-costs-credits"
+      ]
+     },
+     {
+      "id": "R37",
+      "question": "What exactly is Etsy?",
+      "rank": 14,
+      "top3": [
+       "67-chat-actions#intro",
+       "40-account-and-escalation#verification-kyc-business-verification",
+       "67-chat-actions#intro-p2"
+      ]
+     },
+     {
+      "id": "S18",
+      "question": "etsy is holding my money, why?",
+      "rank": 18,
+      "top3": [
+       "53-etsy-orders-payments#etsy-payments",
+       "53-etsy-orders-payments#payout-deposit-schedule",
+       "40-account-and-escalation#when-to-raise-a-support-ticket"
+      ]
+     },
+     {
+      "id": "S22",
+      "question": "where are all the pictures i uploaded",
+      "rank": 13,
+      "top3": [
+       "60-portal-navigation#the-sidebar-icon-rail",
+       "53-etsy-orders-payments#shipping-and-tracking",
+       "64-orders-dashboard-pinterest#cost-calculator-public-page"
+      ]
+     },
+     {
+      "id": "S25",
+      "question": "what do I get in the free shop analysis report",
+      "rank": 10,
+      "top3": [
+       "63-shop-analysis-and-competitive#shop-analysis-public-page",
+       "63-shop-analysis-and-competitive#common-problems-and-fixes",
+       "63-shop-analysis-and-competitive#compare-vs-competitors-inside-the-portal/when-and-how-analyses-happen"
+      ]
+     },
+     {
+      "id": "S29",
+      "question": "what emails or notifications will i get",
+      "rank": 10,
+      "top3": [
+       "60-portal-navigation#signing-in-and-first-time-setup",
+       "40-account-and-escalation#sign-in-and-password",
+       "64-orders-dashboard-pinterest#help-support"
+      ]
+     },
+     {
+      "id": "N18",
+      "question": "Can I try Smart Listing without signing up?",
+      "rank": 14,
+      "top3": [
+       "60-portal-navigation#signing-in-and-first-time-setup",
+       "10-etsy-connection#how-to-connect",
+       "20-listings#creating-listings"
+      ]
+     },
+     {
+      "id": "N19",
+      "question": "Any tips for answering buyer messages?",
+      "rank": null,
+      "top3": [
+       "67-chat-actions#intro",
+       "54-etsy-growth#seasonal-tips",
+       "67-chat-actions#intro-p4"
+      ]
+     },
+     {
+      "id": "N22",
+      "question": "What makes a good first photo on Etsy?",
+      "rank": 11,
+      "top3": [
+       "50-etsy-basics#seller-account-and-settings",
+       "67-chat-actions#intro-p2",
+       "67-chat-actions#intro-p3"
+      ]
+     }
+    ]
+   }
+  },
+  "Dense only": {
+   "dev": {
+    "n": 61,
+    "recall_at": {
+     "1": 0.6885245901639344,
+     "2": 0.8032786885245902,
+     "3": 0.8524590163934426,
+     "4": 0.9180327868852459,
+     "5": 0.9508196721311475,
+     "6": 0.9836065573770492,
+     "7": 0.9836065573770492,
+     "8": 0.9836065573770492,
+     "9": 0.9836065573770492,
+     "10": 0.9836065573770492
+    },
+    "mrr": 0.7920765027322405,
+    "recall_at_8_served": 0.9836065573770492,
+    "misses": [
+     {
+      "id": "R13",
+      "question": "Could you create several listings at once for me?",
+      "rank": 12,
+      "top3": [
+       "62-listing-manager-bulk-templates#bulk-listing-listings-new-bulk-listing-or-sidebar-bulk-listing-premium-plan",
+       "62-listing-manager-bulk-templates#templates-pro-plan",
+       "20-listings#creating-listings"
+      ]
+     }
+    ]
+   },
+   "test": {
+    "n": 30,
+    "recall_at": {
+     "1": 0.7666666666666667,
+     "2": 0.8333333333333334,
+     "3": 0.8333333333333334,
+     "4": 0.8666666666666667,
+     "5": 0.9333333333333333,
+     "6": 0.9333333333333333,
+     "7": 0.9333333333333333,
+     "8": 0.9333333333333333,
+     "9": 0.9333333333333333,
+     "10": 0.9333333333333333
+    },
+    "mrr": 0.8263141025641025,
+    "recall_at_8_served": 0.9333333333333333,
+    "misses": [
+     {
+      "id": "R01",
+      "question": "Is it possible for you to set a publish time on one of my listings?",
+      "rank": 13,
+      "top3": [
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/scheduling-a-publish-premium-plan",
+       "20-listings#scheduling",
+       "62-listing-manager-bulk-templates#common-problems-and-fixes"
+      ]
+     },
+     {
+      "id": "R08",
+      "question": "so how is that priced?",
+      "rank": 16,
+      "top3": [
+       "61-smart-listing-flow#what-costs-credits",
+       "64-orders-dashboard-pinterest#cost-calculator-public-page",
+       "30-plans-credits-payments#what-costs-credits"
+      ]
+     }
+    ]
+   },
+   "all": {
+    "n": 91,
+    "recall_at": {
+     "1": 0.7142857142857143,
+     "2": 0.8131868131868132,
+     "3": 0.8461538461538461,
+     "4": 0.9010989010989011,
+     "5": 0.945054945054945,
+     "6": 0.967032967032967,
+     "7": 0.967032967032967,
+     "8": 0.967032967032967,
+     "9": 0.967032967032967,
+     "10": 0.967032967032967
+    },
+    "mrr": 0.8033636235559313,
+    "recall_at_8_served": 0.967032967032967,
+    "misses": [
+     {
+      "id": "R01",
+      "question": "Is it possible for you to set a publish time on one of my listings?",
+      "rank": 13,
+      "top3": [
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/scheduling-a-publish-premium-plan",
+       "20-listings#scheduling",
+       "62-listing-manager-bulk-templates#common-problems-and-fixes"
+      ]
+     },
+     {
+      "id": "R08",
+      "question": "so how is that priced?",
+      "rank": 16,
+      "top3": [
+       "61-smart-listing-flow#what-costs-credits",
+       "64-orders-dashboard-pinterest#cost-calculator-public-page",
+       "30-plans-credits-payments#what-costs-credits"
+      ]
+     },
+     {
+      "id": "R13",
+      "question": "Could you create several listings at once for me?",
+      "rank": 12,
+      "top3": [
+       "62-listing-manager-bulk-templates#bulk-listing-listings-new-bulk-listing-or-sidebar-bulk-listing-premium-plan",
+       "62-listing-manager-bulk-templates#templates-pro-plan",
+       "20-listings#creating-listings"
+      ]
+     }
+    ]
+   }
+  },
+  "Hybrid, equal weights": {
+   "dev": {
+    "n": 61,
+    "recall_at": {
+     "1": 0.639344262295082,
+     "2": 0.7540983606557377,
+     "3": 0.7868852459016393,
+     "4": 0.819672131147541,
+     "5": 0.9344262295081968,
+     "6": 0.9508196721311475,
+     "7": 0.9508196721311475,
+     "8": 0.9672131147540983,
+     "9": 0.9672131147540983,
+     "10": 0.9672131147540983
+    },
+    "mrr": 0.7449453551912569,
+    "recall_at_8_served": 0.9672131147540983,
+    "misses": [
+     {
+      "id": "R13",
+      "question": "Could you create several listings at once for me?",
+      "rank": null,
+      "top3": [
+       "62-listing-manager-bulk-templates#bulk-listing-listings-new-bulk-listing-or-sidebar-bulk-listing-premium-plan",
+       "61-smart-listing-flow#intro",
+       "62-listing-manager-bulk-templates#common-problems-and-fixes"
+      ]
+     },
+     {
+      "id": "R25",
+      "question": "Which screen shows listings that are set to go live later?",
+      "rank": 12,
+      "top3": [
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/bottom-bar-buttons",
+       "62-listing-manager-bulk-templates#common-problems-and-fixes",
+       "67-chat-actions#intro-p2"
+      ]
+     }
+    ]
+   },
+   "test": {
+    "n": 30,
+    "recall_at": {
+     "1": 0.6333333333333333,
+     "2": 0.7666666666666667,
+     "3": 0.8,
+     "4": 0.8333333333333334,
+     "5": 0.9,
+     "6": 0.9,
+     "7": 0.9,
+     "8": 0.9,
+     "9": 0.9,
+     "10": 0.9333333333333333
+    },
+    "mrr": 0.7398611111111111,
+    "recall_at_8_served": 0.9,
+    "misses": [
+     {
+      "id": "R01",
+      "question": "Is it possible for you to set a publish time on one of my listings?",
+      "rank": 20,
+      "top3": [
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/scheduling-a-publish-premium-plan",
+       "20-listings#common-publish-failures-and-fixes",
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/bottom-bar-buttons"
+      ]
+     },
+     {
+      "id": "R08",
+      "question": "so how is that priced?",
+      "rank": 16,
+      "top3": [
+       "61-smart-listing-flow#what-costs-credits",
+       "64-orders-dashboard-pinterest#cost-calculator-public-page",
+       "30-plans-credits-payments#what-costs-credits"
+      ]
+     },
+     {
+      "id": "N19",
+      "question": "Any tips for answering buyer messages?",
+      "rank": 10,
+      "top3": [
+       "54-etsy-growth#seasonal-tips",
+       "53-etsy-orders-payments#order-flow",
+       "50-etsy-basics#shop-policies"
+      ]
+     }
+    ]
+   },
+   "all": {
+    "n": 91,
+    "recall_at": {
+     "1": 0.6373626373626373,
+     "2": 0.7582417582417582,
+     "3": 0.7912087912087912,
+     "4": 0.8241758241758241,
+     "5": 0.9230769230769231,
+     "6": 0.9340659340659341,
+     "7": 0.9340659340659341,
+     "8": 0.945054945054945,
+     "9": 0.945054945054945,
+     "10": 0.9560439560439561
+    },
+    "mrr": 0.7432692307692308,
+    "recall_at_8_served": 0.945054945054945,
+    "misses": [
+     {
+      "id": "R01",
+      "question": "Is it possible for you to set a publish time on one of my listings?",
+      "rank": 20,
+      "top3": [
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/scheduling-a-publish-premium-plan",
+       "20-listings#common-publish-failures-and-fixes",
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/bottom-bar-buttons"
+      ]
+     },
+     {
+      "id": "R08",
+      "question": "so how is that priced?",
+      "rank": 16,
+      "top3": [
+       "61-smart-listing-flow#what-costs-credits",
+       "64-orders-dashboard-pinterest#cost-calculator-public-page",
+       "30-plans-credits-payments#what-costs-credits"
+      ]
+     },
+     {
+      "id": "R13",
+      "question": "Could you create several listings at once for me?",
+      "rank": null,
+      "top3": [
+       "62-listing-manager-bulk-templates#bulk-listing-listings-new-bulk-listing-or-sidebar-bulk-listing-premium-plan",
+       "61-smart-listing-flow#intro",
+       "62-listing-manager-bulk-templates#common-problems-and-fixes"
+      ]
+     },
+     {
+      "id": "R25",
+      "question": "Which screen shows listings that are set to go live later?",
+      "rank": 12,
+      "top3": [
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/bottom-bar-buttons",
+       "62-listing-manager-bulk-templates#common-problems-and-fixes",
+       "67-chat-actions#intro-p2"
+      ]
+     },
+     {
+      "id": "N19",
+      "question": "Any tips for answering buyer messages?",
+      "rank": 10,
+      "top3": [
+       "54-etsy-growth#seasonal-tips",
+       "53-etsy-orders-payments#order-flow",
+       "50-etsy-basics#shop-policies"
+      ]
+     }
+    ]
+   }
+  },
+  "Hybrid, tuned on dev": {
+   "dev": {
+    "n": 61,
+    "recall_at": {
+     "1": 0.7213114754098361,
+     "2": 0.8360655737704918,
+     "3": 0.8360655737704918,
+     "4": 0.9344262295081968,
+     "5": 0.9508196721311475,
+     "6": 0.9672131147540983,
+     "7": 0.9836065573770492,
+     "8": 0.9836065573770492,
+     "9": 0.9836065573770492,
+     "10": 0.9836065573770492
+    },
+    "mrr": 0.8128024980483997,
+    "recall_at_8_served": 0.9836065573770492,
+    "misses": [
+     {
+      "id": "R13",
+      "question": "Could you create several listings at once for me?",
+      "rank": 14,
+      "top3": [
+       "62-listing-manager-bulk-templates#bulk-listing-listings-new-bulk-listing-or-sidebar-bulk-listing-premium-plan",
+       "61-smart-listing-flow#intro",
+       "62-listing-manager-bulk-templates#common-problems-and-fixes"
+      ]
+     }
+    ]
+   },
+   "test": {
+    "n": 30,
+    "recall_at": {
+     "1": 0.7666666666666667,
+     "2": 0.7666666666666667,
+     "3": 0.8333333333333334,
+     "4": 0.9,
+     "5": 0.9333333333333333,
+     "6": 0.9333333333333333,
+     "7": 0.9333333333333333,
+     "8": 0.9333333333333333,
+     "9": 0.9333333333333333,
+     "10": 0.9333333333333333
+    },
+    "mrr": 0.8166865079365079,
+    "recall_at_8_served": 0.9333333333333333,
+    "misses": [
+     {
+      "id": "R01",
+      "question": "Is it possible for you to set a publish time on one of my listings?",
+      "rank": 14,
+      "top3": [
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/scheduling-a-publish-premium-plan",
+       "62-listing-manager-bulk-templates#common-problems-and-fixes",
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/bottom-bar-buttons"
+      ]
+     },
+     {
+      "id": "R08",
+      "question": "so how is that priced?",
+      "rank": 16,
+      "top3": [
+       "61-smart-listing-flow#what-costs-credits",
+       "64-orders-dashboard-pinterest#cost-calculator-public-page",
+       "30-plans-credits-payments#what-costs-credits"
+      ]
+     }
+    ]
+   },
+   "all": {
+    "n": 91,
+    "recall_at": {
+     "1": 0.7362637362637363,
+     "2": 0.8131868131868132,
+     "3": 0.8351648351648352,
+     "4": 0.9230769230769231,
+     "5": 0.945054945054945,
+     "6": 0.9560439560439561,
+     "7": 0.967032967032967,
+     "8": 0.967032967032967,
+     "9": 0.967032967032967,
+     "10": 0.967032967032967
+    },
+    "mrr": 0.8140829408686552,
+    "recall_at_8_served": 0.967032967032967,
+    "misses": [
+     {
+      "id": "R01",
+      "question": "Is it possible for you to set a publish time on one of my listings?",
+      "rank": 14,
+      "top3": [
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/scheduling-a-publish-premium-plan",
+       "62-listing-manager-bulk-templates#common-problems-and-fixes",
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/bottom-bar-buttons"
+      ]
+     },
+     {
+      "id": "R08",
+      "question": "so how is that priced?",
+      "rank": 16,
+      "top3": [
+       "61-smart-listing-flow#what-costs-credits",
+       "64-orders-dashboard-pinterest#cost-calculator-public-page",
+       "30-plans-credits-payments#what-costs-credits"
+      ]
+     },
+     {
+      "id": "R13",
+      "question": "Could you create several listings at once for me?",
+      "rank": 14,
+      "top3": [
+       "62-listing-manager-bulk-templates#bulk-listing-listings-new-bulk-listing-or-sidebar-bulk-listing-premium-plan",
+       "61-smart-listing-flow#intro",
+       "62-listing-manager-bulk-templates#common-problems-and-fixes"
+      ]
+     }
+    ]
+   }
+  },
+  "Hybrid, tuned, + 2 history turns": {
+   "dev": {
+    "n": 61,
+    "recall_at": {
+     "1": 0.7049180327868853,
+     "2": 0.819672131147541,
+     "3": 0.819672131147541,
+     "4": 0.9344262295081968,
+     "5": 0.9508196721311475,
+     "6": 0.9672131147540983,
+     "7": 0.9836065573770492,
+     "8": 0.9836065573770492,
+     "9": 0.9836065573770492,
+     "10": 0.9836065573770492
+    },
+    "mrr": 0.8005074160811866,
+    "recall_at_8_served": 0.9836065573770492,
+    "misses": [
+     {
+      "id": "R13",
+      "question": "Could you create several listings at once for me?",
+      "rank": 14,
+      "top3": [
+       "62-listing-manager-bulk-templates#bulk-listing-listings-new-bulk-listing-or-sidebar-bulk-listing-premium-plan",
+       "61-smart-listing-flow#intro",
+       "62-listing-manager-bulk-templates#common-problems-and-fixes"
+      ]
+     }
+    ]
+   },
+   "test": {
+    "n": 30,
+    "recall_at": {
+     "1": 0.6666666666666666,
+     "2": 0.7,
+     "3": 0.8,
+     "4": 0.8666666666666667,
+     "5": 0.9333333333333333,
+     "6": 0.9333333333333333,
+     "7": 0.9666666666666667,
+     "8": 0.9666666666666667,
+     "9": 0.9666666666666667,
+     "10": 0.9666666666666667
+    },
+    "mrr": 0.7538095238095238,
+    "recall_at_8_served": 0.9666666666666667,
+    "misses": [
+     {
+      "id": "R01",
+      "question": "Is it possible for you to set a publish time on one of my listings?",
+      "rank": 14,
+      "top3": [
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/scheduling-a-publish-premium-plan",
+       "62-listing-manager-bulk-templates#common-problems-and-fixes",
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/bottom-bar-buttons"
+      ]
+     }
+    ]
+   },
+   "all": {
+    "n": 91,
+    "recall_at": {
+     "1": 0.6923076923076923,
+     "2": 0.7802197802197802,
+     "3": 0.8131868131868132,
+     "4": 0.9120879120879121,
+     "5": 0.945054945054945,
+     "6": 0.9560439560439561,
+     "7": 0.978021978021978,
+     "8": 0.978021978021978,
+     "9": 0.978021978021978,
+     "10": 0.978021978021978
+    },
+    "mrr": 0.785112506541078,
+    "recall_at_8_served": 0.978021978021978,
+    "misses": [
+     {
+      "id": "R01",
+      "question": "Is it possible for you to set a publish time on one of my listings?",
+      "rank": 14,
+      "top3": [
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/scheduling-a-publish-premium-plan",
+       "62-listing-manager-bulk-templates#common-problems-and-fixes",
+       "62-listing-manager-bulk-templates#the-listing-editor-new-listing-edit-listing/bottom-bar-buttons"
+      ]
+     },
+     {
+      "id": "R13",
+      "question": "Could you create several listings at once for me?",
+      "rank": 14,
+      "top3": [
+       "62-listing-manager-bulk-templates#bulk-listing-listings-new-bulk-listing-or-sidebar-bulk-listing-premium-plan",
+       "61-smart-listing-flow#intro",
+       "62-listing-manager-bulk-templates#common-problems-and-fixes"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "embedding_calls_this_run": 0
+}
